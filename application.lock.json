@@ -1,13 +1,13 @@
 {
-  "id" : "app-consortia-manager-1.5.0-SNAPSHOT.100200000012396",
+  "id" : "app-consortia-manager-1.5.0-SNAPSHOT.100200000012474",
   "name" : "app-consortia-manager",
-  "version" : "1.5.0-SNAPSHOT.100200000012396",
+  "version" : "1.5.0-SNAPSHOT.100200000012474",
   "description" : "Application for FOLIO",
   "modules" : [ ],
   "uiModules" : [ {
-    "id" : "folio_consortia-settings-3.2.1099000000000264",
+    "id" : "folio_consortia-settings-3.2.1099000000000272",
     "name" : "folio_consortia-settings",
-    "version" : "3.2.1099000000000264"
+    "version" : "3.2.1099000000000272"
   } ],
   "dependencies" : [ {
     "name" : "app-consortia",
@@ -16,7 +16,7 @@
   } ],
   "moduleDescriptors" : [ ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_consortia-settings-3.2.1099000000000264",
+    "id" : "folio_consortia-settings-3.2.1099000000000272",
     "name" : "Consortia settings",
     "requires" : [ {
       "id" : "consortia",
